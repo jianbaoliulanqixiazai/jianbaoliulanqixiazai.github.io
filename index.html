@@ -1,0 +1,59 @@
+﻿<!DOCTYPE html><html lang=zh-CN><head><meta charset=UTF-8><meta name=viewport content="width=device-width,initial-scale=1.0"><title>剪刀浏览器 - 剪去繁杂·留下纯粹</title><meta name=description content="剪刀浏览器"><meta name=robots content=index,follow>
+<style>
+:root{--b:#1e3a5f;--o:#f97316;--d:#0f172a;--t:#1e293b;--m:#64748b}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;color:#fff;background:var(--d);line-height:1.7}
+.c{max-width:1120px;margin:0 auto;padding:0 28px}
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(15,23,42,.95);border-bottom:1px solid rgba(249,115,22,.08)}
+.nav-inner{display:flex;align-items:center;height:60px;justify-content:space-between}
+.nav-logo{display:flex;align-items:center;gap:12px;font-size:16px;font-weight:600;color:#fff}
+.scissors-icon{position:relative;width:32px;height:20px}
+.scissors-icon::before,.scissors-icon::after{content:'';position:absolute;top:0;width:12px;height:20px;border:2px solid var(--o);border-radius:50% 50% 50% 2px;transform:rotate(-30deg)}
+.scissors-icon::before{left:0}.scissors-icon::after{right:0;transform:rotate(30deg)}
+.hero{position:relative;overflow:hidden;min-height:80vh;display:flex;align-items:center}
+.hero::before{content:'';position:absolute;top:0;right:0;width:50%;height:100%;background:linear-gradient(135deg,transparent 30%,rgba(249,115,22,.03) 100%);clip-path:polygon(20% 0,100% 0,100% 100%,0 100%)}
+.hero-content{position:relative;z-index:1;max-width:600px}
+.hero h1{font-size:3.4em;font-weight:700;line-height:1.1;margin-bottom:16px}
+.hero h1 em{font-style:normal;color:var(--o);position:relative}
+.hero h1 em::after{content:'';position:absolute;bottom:-2px;left:0;right:0;height:2px;background:var(--o);transform:scaleX(.3);transform-origin:right;transition:.5s}
+.hero h1:hover em::after{transform:scaleX(1);transform-origin:left}
+.hero p{font-size:1em;color:var(--m);max-width:480px;margin-bottom:32px;line-height:1.8}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-flex;padding:14px 32px;font-size:.88em;font-weight:600;text-decoration:none;transition:.3s;min-width:150px;justify-content:center}
+.btn-o{background:var(--o);color:#fff;clip-path:polygon(8px 0,100% 0,calc(100% - 8px) 100%,0 100%)}.btn-o:hover{background:#ea580c}
+.btn-t{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.15)}.btn-t:hover{background:rgba(255,255,255,.04)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;background:rgba(249,115,22,.04);margin-top:-1px}
+.stat{padding:32px 20px;text-align:center;background:var(--d)}.stat .n{font-size:1.6em;font-weight:700;color:var(--o)}.stat .l{font-size:.76em;color:var(--m);margin-top:4px}
+.sec{padding:80px 0}
+.sh{text-align:center;margin-bottom:52px}.sh .t{display:inline-block;padding:3px 14px;border:1px solid rgba(249,115,22,.15);color:var(--o);font-size:.68em;font-weight:600;margin-bottom:10px;letter-spacing:3px}
+.sh h2{font-size:1.8em;font-weight:700;margin-bottom:6px}.sh p{color:var(--m)}
+.fg{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.fc{background:#1a1a2e;padding:38px 24px;text-align:center;transition:.4s;position:relative;overflow:hidden;border-radius:4px}
+.fc::before{content:'';position:absolute;top:0;right:0;width:0;height:0;border-style:solid;border-width:0 30px 30px 0;border-color:transparent var(--o) transparent transparent;opacity:0;transition:.3s}
+.fc:hover::before{opacity:1}.fc:hover{transform:translateY(-4px);background:#1f1f36}
+.fc .ic{font-size:30px;margin-bottom:14px}.fc h3{font-size:.9em;font-weight:600;margin-bottom:8px}.fc p{font-size:.8em;color:var(--m);line-height:1.6}
+.dl{background:linear-gradient(135deg,var(--d),var(--b));padding:65px 0;text-align:center}
+.dl h2{font-size:1.5em;font-weight:700;margin-bottom:8px}.dl p{color:var(--m);margin-bottom:30px}
+footer{text-align:center;padding:24px;color:rgba(255,255,255,.1);font-size:.74em}
+@media(max-width:768px){.hero h1{font-size:2.2em}.hero{min-height:auto;padding:110px 0 50px}.stats{grid-template-columns:repeat(2,1fr)}.fg{grid-template-columns:1fr;gap:16px}.hero::before{width:100%;clip-path:polygon(0 30%,100% 0,100% 100%,0 100%)}}
+</style></head><body>
+<nav class=nav><div class=c><div class=nav-inner><div class=nav-logo><div class=scissors-icon></div>剪刀浏览器</div></div></div></nav>
+<section class=hero><div class=c><div class=hero-content>
+<h1>剪去繁杂<br><em>留下纯粹</em></h1>
+<p>剪刀浏览器以锋利精准的裁剪为设计哲学。剪掉广告、剪掉冗余、剪掉一切干扰你浏览的杂音。只保留最纯粹、最高效的上网体验。</p>
+<div class=hero-btns><a class="btn btn-o" href="https://www.xiazai.889988.info/" rel=nofollow>免费下载</a><a class="btn btn-t" href="https://www.xiazai.889988.info/" rel=nofollow>移动版</a></div>
+</div></div></section>
+<section class=stats><div class=c style=display:contents><div class=stat><div class=n>450万</div><div class=l>裁剪者</div></div><div class=stat><div class=n>4.8★</div><div class=l>锐利评分</div></div><div class=stat><div class=n>0.1s</div><div class=l>剪切速度</div></div><div class=stat><div class=n>99.9%</div><div class=l>纯净率</div></div></div></section>
+<section class=sec><div class=c><div class=sh><div class=t>CUT THE NOISE</div><h2>锋利裁剪</h2></div>
+<div class=fg>
+<div class=fc><div class=ic>✂️</div><h3>广告裁剪引擎</h3><p>剪刀浏览器的核心能力——如利剪般裁掉网页中的广告和追踪脚本，还你一个纯净清爽的网页。</p></div>
+<div class=fc><div class=ic>⚡</div><h3>锋刃加速</h3><p>裁掉冗余代码和臃肿资源后，页面加载速度自然更快。剪掉负担，快感翻倍。</p></div>
+<div class=fc><div class=ic>🎯</div><h3>精准剪藏</h3><p>如剪刀般精确剪下你需要的网页片段。一键裁剪保存到剪藏夹，知识收集从未如此精准高效。</p></div>
+<div class=fc><div class=ic>🛡️</div><h3>剪刀防护</h3><p>主动剪断恶意脚本和追踪链接。剪刀不仅是工具，更是你的网络防护武器。</p></div>
+<div class=fc><div class=ic>📐</div><h3>精准排版</h3><p>裁掉广告后自动重排页面布局，让内容完美填充每一寸屏幕。裁剪后的网页反而更美观。</p></div>
+<div class=fc><div class=ic>💎</div><h3>极简界面</h3><p>剪刀浏览器的界面本身就是裁剪哲学的体现。所有不必要的按钮都被剪掉了，只留最核心的功能。</p></div>
+</div></div></section>
+<section class=dl><div class=c><h2>剪刀 · 剪出纯净</h2><p>免费 · 全平台</p><div class=hero-btns style=justify-content:center><a class="btn btn-o" href="https://www.xiazai.889988.info/" rel=nofollow">PC 客户端下载</a><a class="btn btn-t" href="https://www.xiazai.889988.info/" rel=nofollow">手机版本下载</a></div></div></section>
+<footer><div class=c>© 2026 剪刀浏览器 保留所有权利</div></footer>
+<script charset=UTF-8 id=LA_COLLECT src=//sdk.51.la/js-sdk-pro.min.js></script><script>LA.init({id:"Ju40pEfBnabx2cSK",ck:"Ju40pEfBnabx2cSK"})</script>
+</body></html>
